@@ -34,11 +34,11 @@
       "youtube": [
         {
           "label": "Vol. 1",
-          "url": "https://youtu.be/YzuMakgTa5k"
+          "url": "https://youtu.be/bgbxuTFOKZE"
         },
         {
           "label": "Vol. 2",
-          "url": "https://youtu.be/8QsHtq_bP4g"
+          "url": "https://youtu.be/La7-0Jh7w04"
         }
       ]
     },
@@ -120,12 +120,54 @@
       "asin": "B0HNG5RMF7",
       "youtube": "https://youtu.be/QYf_ayng_wY",
       "youtubeLabel": "Watch the free audiobook"
+    },
+    {
+      "title": "This Book Has Two Authors. One Is Not Human.",
+      "subtitle": "Everyone Can Co-Author a New World for All",
+      "blurb": "Purpose and motivation after machines can do it better: push your own boundaries instead of chasing trophies, and use the trophy winner to make humanity better. Written with AI, on purpose.",
+      "cover": "/img/books/two-authors.jpg",
+      "asin": "",
+      "youtube": [
+        {
+          "label": "Vol. 1",
+          "url": "https://youtu.be/qAfx5wp5cRQ"
+        },
+        {
+          "label": "Vol. 2",
+          "url": "https://youtu.be/7zLzdNFxWN0"
+        }
+      ]
+    },
+    {
+      "title": "The Floor Proof",
+      "subtitle": "Cryptography's Missing Floor and the Race to Find It",
+      "blurb": "Nobody has proved that factoring has to be hard. A guided tour of the missing floor under modern cryptography, what a proof would take, and what it would mean for everyone.",
+      "cover": "/img/books/the-floor-proof.jpg",
+      "asin": "",
+      "youtube": [
+        {
+          "label": "Vol. 1",
+          "url": "https://youtu.be/NcwbecVgFGQ"
+        },
+        {
+          "label": "Vol. 2",
+          "url": "https://youtu.be/EeX74DY6sjo"
+        }
+      ]
+    },
+    {
+      "title": "Symmetry Without End",
+      "subtitle": "The Kaleidoscope Art of Jonathan Kendall",
+      "blurb": "A hardcover collection of full-page kaleidoscope plates, hand-picked from more than 2,500 pieces of digital art.",
+      "cover": "/img/books/symmetry-without-end.jpg",
+      "asin": "B0HTBB5NVZ",
+      "youtube": ""
     }
   ],
   "series": [
     {
       "name": "The Number Country",
-      "arc": "Arc One",
+      "arc": "Arcs One and Two",
       "blurb": "",
       "note": "Arc Two (Books 11–20) coming.",
       "books": [
@@ -144,6 +186,16 @@
               "label": "Vol. 2",
               "url": "https://youtu.be/SDZI7Bxic20"
             }
+          ],
+          "links": [
+            {
+              "label": "Listen on ElevenReader",
+              "url": "https://elevenreader.io/audiobooks/forward-only-audiobook/pj_XOorJnyEQpXn9oqVuAIR"
+            },
+            {
+              "label": "Full-cast audiobook",
+              "url": "https://youtu.be/hDwOGZ4vBTg"
+            }
           ]
         },
         {
@@ -152,6 +204,29 @@
           "tagline": "Anyone may seal it. Only two may open it.",
           "cover": "/img/books/nc-02-the-ceiling.jpg",
           "asin": "B0HQVS799C",
+          "youtube": [
+            {
+              "label": "Vol. 1",
+              "url": "https://youtu.be/YzuMakgTa5k"
+            },
+            {
+              "label": "Vol. 2",
+              "url": "https://youtu.be/8QsHtq_bP4g"
+            }
+          ],
+          "links": [
+            {
+              "label": "Full-cast audiobook",
+              "url": "https://youtu.be/eannc77JjFs"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "title": "The Mirror Abacus",
+          "tagline": "",
+          "cover": "/img/books/nc-03-the-mirror-abacus.jpg",
+          "asin": "B0HRSN38ZT",
           "youtube": [
             {
               "label": "Vol. 1",
@@ -164,28 +239,11 @@
           ]
         },
         {
-          "n": 3,
-          "title": "The Mirror Abacus",
-          "tagline": "",
-          "cover": "/img/books/nc-03-the-mirror-abacus.jpg",
-          "asin": "",
-          "youtube": [
-            {
-              "label": "Vol. 1",
-              "url": "https://youtu.be/hx4DN2dN_xU"
-            },
-            {
-              "label": "Vol. 2",
-              "url": "https://youtu.be/2aL6gc3FVWY"
-            }
-          ]
-        },
-        {
           "n": 4,
           "title": "The Sideways Country",
           "tagline": "Two cities. One question.",
           "cover": "/img/books/nc-04-the-sideways-country.jpg",
-          "asin": "",
+          "asin": "B0HHR5RSY5",
           "youtube": [
             {
               "label": "Vol. 1",
@@ -202,15 +260,15 @@
           "title": "The Ring of N",
           "tagline": "Every walk comes back on itself.",
           "cover": "/img/books/nc-05-the-ring-of-n.jpg",
-          "asin": "",
+          "asin": "B0HS6LZVSP",
           "youtube": [
             {
               "label": "Vol. 1",
-              "url": "https://youtu.be/PhipDmq4eXI"
+              "url": "https://youtu.be/hx4DN2dN_xU"
             },
             {
               "label": "Vol. 2",
-              "url": "https://youtu.be/wFZpBP4wRps"
+              "url": "https://youtu.be/2aL6gc3FVWY"
             }
           ]
         },
@@ -219,15 +277,15 @@
           "title": "The Wander",
           "tagline": "Left, right, rest.",
           "cover": "/img/books/nc-06-the-wander.jpg",
-          "asin": "",
+          "asin": "B0HSKZHT8Y",
           "youtube": [
             {
               "label": "Vol. 1",
-              "url": "https://youtu.be/kGkc7HxjbVw"
+              "url": "https://youtu.be/wFZpBP4wRps"
             },
             {
               "label": "Vol. 2",
-              "url": "https://youtu.be/iNTf4fQJ4fQ"
+              "url": "https://youtu.be/PhipDmq4eXI"
             }
           ]
         },
@@ -236,11 +294,15 @@
           "title": "The Dial",
           "tagline": "The signal is free.",
           "cover": "/img/books/nc-07-the-dial.jpg",
-          "asin": "",
+          "asin": "B0HS9L757V",
           "youtube": [
             {
+              "label": "Vol. 1",
+              "url": "https://youtu.be/DMzDrfOchRQ"
+            },
+            {
               "label": "Vol. 2",
-              "url": "https://youtu.be/bgbxuTFOKZE"
+              "url": "https://youtu.be/iNTf4fQJ4fQ"
             }
           ]
         },
@@ -249,11 +311,11 @@
           "title": "The Log Bridge",
           "tagline": "Houses multiply. Steps add.",
           "cover": "/img/books/nc-08-the-log-bridge.jpg",
-          "asin": "",
+          "asin": "B0HJSPT5NG",
           "youtube": [
             {
               "label": "Vol. 1",
-              "url": "https://youtu.be/La7-0Jh7w04"
+              "url": "https://youtu.be/kGkc7HxjbVw"
             },
             {
               "label": "Vol. 2",
@@ -283,7 +345,42 @@
           "title": "The Tower Nobody Built",
           "tagline": "What is built first is kept.",
           "cover": "/img/books/nc-10-the-tower-nobody-built.jpg",
-          "asin": ""
+          "asin": "",
+          "youtube": [
+            {
+              "label": "Vol. 1",
+              "url": "https://youtu.be/B5fIabUneTg"
+            },
+            {
+              "label": "Vol. 2",
+              "url": "https://youtu.be/Bg7rzpt65j4"
+            }
+          ]
+        },
+        {
+          "n": 11,
+          "title": "The Loop Seen Whole",
+          "tagline": "",
+          "cover": "/img/books/nc-11-the-loop-seen-whole.jpg",
+          "asin": "",
+          "youtube": [
+            {
+              "label": "Vol. 1",
+              "url": "https://youtu.be/PxuThcy7LX4"
+            },
+            {
+              "label": "Vol. 2",
+              "url": "https://youtu.be/szYIFuu6Oxo"
+            }
+          ]
+        },
+        {
+          "n": 12,
+          "title": "Half a Wall",
+          "tagline": "",
+          "cover": "/img/books/nc-12-half-a-wall.jpg",
+          "asin": "",
+          "youtube": []
         }
       ]
     }

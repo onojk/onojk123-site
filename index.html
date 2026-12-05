@@ -418,7 +418,8 @@
         g.appendChild(a);});
       row.appendChild(g);
     }
-    if(!row.childNodes.length)row.appendChild(el('span','status',fallback));
+    (b.links||[]).forEach(function(x){if(x&&x.url)row.appendChild(ext(x.url,x.label||'Listen'));});
+  if(!row.childNodes.length)row.appendChild(el('span','status',fallback));
     return row;
   }
   function placeholder(title,label){var d=el('div','ph',title);d.setAttribute('role','img');

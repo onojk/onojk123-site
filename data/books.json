@@ -103,6 +103,11 @@
       "status": "live",
       "formats": [
         {
+          "type": "kindle",
+          "asin": "B0HNG5RMF7",
+          "url": "https://www.amazon.com/dp/B0HNG5RMF7"
+        },
+        {
           "type": "audiobook",
           "asin": "B0HNG5RMF7",
           "url": "https://www.amazon.com/dp/B0HNG5RMF7"
@@ -225,7 +230,7 @@
       "subtitle": "Sieves, Strikes, and the Price of Seeing Primes",
       "series": null,
       "series_number": null,
-      "status": "TODO",
+      "status": "coming",
       "formats": [
         {
           "type": "kindle",
@@ -306,11 +311,11 @@
       "readalong_urls": [
         {
           "label": "Vol. 1",
-          "url": "https://youtu.be/YzuMakgTa5k"
+          "url": "https://youtu.be/bgbxuTFOKZE"
         },
         {
           "label": "Vol. 2",
-          "url": "https://youtu.be/8QsHtq_bP4g"
+          "url": "https://youtu.be/La7-0Jh7w04"
         }
       ],
       "notes": [
@@ -329,6 +334,18 @@
           "type": "kindle",
           "asin": "B0HQVZMFGW",
           "url": "https://www.amazon.com/dp/B0HQVZMFGW"
+        },
+        {
+          "type": "audiobook",
+          "asin": "TODO",
+          "url": "https://elevenreader.io/audiobooks/forward-only-audiobook/pj_XOorJnyEQpXn9oqVuAIR",
+          "label": "Listen on ElevenReader"
+        },
+        {
+          "type": "audiobook",
+          "asin": "TODO",
+          "url": "https://youtu.be/hDwOGZ4vBTg",
+          "label": "Full-cast audiobook"
         }
       ],
       "date": "TODO",
@@ -363,6 +380,12 @@
           "type": "kindle",
           "asin": "B0HQVS799C",
           "url": "https://www.amazon.com/dp/B0HQVS799C"
+        },
+        {
+          "type": "audiobook",
+          "asin": "TODO",
+          "url": "https://youtu.be/eannc77JjFs",
+          "label": "Full-cast audiobook"
         }
       ],
       "date": "TODO",
@@ -372,11 +395,11 @@
       "readalong_urls": [
         {
           "label": "Vol. 1",
-          "url": "https://youtu.be/hT0T6N8jBF8"
+          "url": "https://youtu.be/YzuMakgTa5k"
         },
         {
           "label": "Vol. 2",
-          "url": "https://youtu.be/0du7uwOOEUs"
+          "url": "https://youtu.be/8QsHtq_bP4g"
         }
       ],
       "tagline": "Anyone may seal it. Only two may open it.",
@@ -391,12 +414,12 @@
       "subtitle": "The Number Country, Book Three",
       "series": "The Number Country",
       "series_number": 3,
-      "status": "TODO",
+      "status": "live",
       "formats": [
         {
           "type": "kindle",
-          "asin": "TODO",
-          "url": "TODO"
+          "asin": "B0HRSN38ZT",
+          "url": "https://www.amazon.com/dp/B0HRSN38ZT"
         }
       ],
       "date": "TODO",
@@ -406,11 +429,11 @@
       "readalong_urls": [
         {
           "label": "Vol. 1",
-          "url": "https://youtu.be/hx4DN2dN_xU"
+          "url": "https://youtu.be/hT0T6N8jBF8"
         },
         {
           "label": "Vol. 2",
-          "url": "https://youtu.be/2aL6gc3FVWY"
+          "url": "https://youtu.be/0du7uwOOEUs"
         }
       ],
       "notes": [
@@ -423,12 +446,12 @@
       "subtitle": "The Number Country, Book Four",
       "series": "The Number Country",
       "series_number": 4,
-      "status": "TODO",
+      "status": "live",
       "formats": [
         {
           "type": "kindle",
-          "asin": "TODO",
-          "url": "TODO"
+          "asin": "B0HHR5RSY5",
+          "url": "https://www.amazon.com/dp/B0HHR5RSY5"
         }
       ],
       "date": "TODO",
@@ -456,12 +479,12 @@
       "subtitle": "The Number Country, Book Five",
       "series": "The Number Country",
       "series_number": 5,
-      "status": "TODO",
+      "status": "live",
       "formats": [
         {
           "type": "kindle",
-          "asin": "TODO",
-          "url": "TODO"
+          "asin": "B0HS6LZVSP",
+          "url": "https://www.amazon.com/dp/B0HS6LZVSP"
         }
       ],
       "date": "TODO",
@@ -471,11 +494,11 @@
       "readalong_urls": [
         {
           "label": "Vol. 1",
-          "url": "https://youtu.be/PhipDmq4eXI"
+          "url": "https://youtu.be/hx4DN2dN_xU"
         },
         {
           "label": "Vol. 2",
-          "url": "https://youtu.be/wFZpBP4wRps"
+          "url": "https://youtu.be/2aL6gc3FVWY"
         }
       ],
       "tagline": "Every walk comes back on itself.",
@@ -489,12 +512,12 @@
       "subtitle": "The Number Country, Book Six",
       "series": "The Number Country",
       "series_number": 6,
-      "status": "TODO",
+      "status": "live",
       "formats": [
         {
           "type": "kindle",
-          "asin": "TODO",
-          "url": "TODO"
+          "asin": "B0HSKZHT8Y",
+          "url": "https://www.amazon.com/dp/B0HSKZHT8Y"
         }
       ],
       "date": "TODO",
@@ -504,11 +527,11 @@
       "readalong_urls": [
         {
           "label": "Vol. 1",
-          "url": "https://youtu.be/kGkc7HxjbVw"
+          "url": "https://youtu.be/wFZpBP4wRps"
         },
         {
           "label": "Vol. 2",
-          "url": "https://youtu.be/iNTf4fQJ4fQ"
+          "url": "https://youtu.be/PhipDmq4eXI"
         }
       ],
       "tagline": "Left, right, rest.",
@@ -522,12 +545,12 @@
       "subtitle": "The Number Country, Book Seven",
       "series": "The Number Country",
       "series_number": 7,
-      "status": "TODO",
+      "status": "live",
       "formats": [
         {
           "type": "kindle",
-          "asin": "TODO",
-          "url": "TODO"
+          "asin": "B0HS9L757V",
+          "url": "https://www.amazon.com/dp/B0HS9L757V"
         }
       ],
       "date": "TODO",
@@ -536,8 +559,12 @@
       "cover": "/img/books/nc-07-the-dial.jpg",
       "readalong_urls": [
         {
+          "label": "Vol. 1",
+          "url": "https://youtu.be/DMzDrfOchRQ"
+        },
+        {
           "label": "Vol. 2",
-          "url": "https://youtu.be/bgbxuTFOKZE"
+          "url": "https://youtu.be/iNTf4fQJ4fQ"
         }
       ],
       "tagline": "The signal is free.",
@@ -552,12 +579,12 @@
       "subtitle": "The Number Country, Book Eight",
       "series": "The Number Country",
       "series_number": 8,
-      "status": "TODO",
+      "status": "live",
       "formats": [
         {
           "type": "kindle",
-          "asin": "TODO",
-          "url": "TODO"
+          "asin": "B0HJSPT5NG",
+          "url": "https://www.amazon.com/dp/B0HJSPT5NG"
         }
       ],
       "date": "TODO",
@@ -567,7 +594,7 @@
       "readalong_urls": [
         {
           "label": "Vol. 1",
-          "url": "https://youtu.be/La7-0Jh7w04"
+          "url": "https://youtu.be/kGkc7HxjbVw"
         },
         {
           "label": "Vol. 2",
@@ -585,7 +612,7 @@
       "subtitle": "The Number Country, Book Nine",
       "series": "The Number Country",
       "series_number": 9,
-      "status": "TODO",
+      "status": "coming",
       "formats": [
         {
           "type": "kindle",
@@ -618,7 +645,7 @@
       "subtitle": "The Number Country, Book Ten",
       "series": "The Number Country",
       "series_number": 10,
-      "status": "TODO",
+      "status": "coming",
       "formats": [
         {
           "type": "kindle",
@@ -630,11 +657,138 @@
       "blurb": "TODO",
       "blurb_status": "TODO",
       "cover": "/img/books/nc-10-the-tower-nobody-built.jpg",
-      "readalong_urls": [],
+      "readalong_urls": [
+        {
+          "label": "Vol. 1",
+          "url": "https://youtu.be/B5fIabUneTg"
+        },
+        {
+          "label": "Vol. 2",
+          "url": "https://youtu.be/Bg7rzpt65j4"
+        }
+      ],
       "tagline": "What is built first is kept.",
       "notes": [
         "Live status: ASK OWNER.",
         "No read-along in repo."
+      ]
+    },
+    {
+      "id": "this-book-has-two-authors",
+      "title": "This Book Has Two Authors. One Is Not Human.",
+      "subtitle": "Everyone Can Co-Author a New World for All",
+      "series": null,
+      "series_number": null,
+      "status": "coming",
+      "formats": [],
+      "date": "TODO",
+      "blurb": "Purpose and motivation after machines can do it better: push your own boundaries instead of chasing trophies, and use the trophy winner to make humanity better. Written with AI, on purpose.",
+      "blurb_status": "DRAFT",
+      "cover": "/img/books/two-authors.jpg",
+      "readalong_urls": [
+        {
+          "label": "Vol. 1",
+          "url": "https://youtu.be/qAfx5wp5cRQ"
+        },
+        {
+          "label": "Vol. 2",
+          "url": "https://youtu.be/7zLzdNFxWN0"
+        }
+      ],
+      "notes": [
+        "Added Dec 4 2026 from books.json sync."
+      ]
+    },
+    {
+      "id": "the-floor-proof",
+      "title": "The Floor Proof",
+      "subtitle": "Cryptography's Missing Floor and the Race to Find It",
+      "series": null,
+      "series_number": null,
+      "status": "coming",
+      "formats": [],
+      "date": "TODO",
+      "blurb": "Nobody has proved that factoring has to be hard. A guided tour of the missing floor under modern cryptography, what a proof would take, and what it would mean for everyone.",
+      "blurb_status": "DRAFT",
+      "cover": "/img/books/the-floor-proof.jpg",
+      "readalong_urls": [
+        {
+          "label": "Vol. 1",
+          "url": "https://youtu.be/NcwbecVgFGQ"
+        },
+        {
+          "label": "Vol. 2",
+          "url": "https://youtu.be/EeX74DY6sjo"
+        }
+      ],
+      "notes": [
+        "Added Dec 4 2026 from books.json sync."
+      ]
+    },
+    {
+      "id": "symmetry-without-end",
+      "title": "Symmetry Without End",
+      "subtitle": "The Kaleidoscope Art of Jonathan Kendall",
+      "series": null,
+      "series_number": null,
+      "status": "live",
+      "formats": [
+        {
+          "type": "paperback",
+          "asin": "B0HTBB5NVZ",
+          "url": "https://www.amazon.com/dp/B0HTBB5NVZ"
+        }
+      ],
+      "date": "TODO",
+      "blurb": "A hardcover collection of full-page kaleidoscope plates, hand-picked from more than 2,500 pieces of digital art.",
+      "blurb_status": "DRAFT",
+      "cover": "/img/books/symmetry-without-end.jpg",
+      "readalong_urls": [],
+      "notes": [
+        "Added Dec 4 2026 from books.json sync."
+      ]
+    },
+    {
+      "id": "nc-11-the-loop-seen-whole",
+      "title": "The Loop Seen Whole",
+      "subtitle": "The Number Country, Book Eleven",
+      "series": "The Number Country",
+      "series_number": 11,
+      "status": "coming",
+      "formats": [],
+      "date": "TODO",
+      "blurb": "TODO",
+      "blurb_status": "TODO",
+      "cover": "/img/books/nc-11-the-loop-seen-whole.jpg",
+      "readalong_urls": [
+        {
+          "label": "Vol. 1",
+          "url": "https://youtu.be/PxuThcy7LX4"
+        },
+        {
+          "label": "Vol. 2",
+          "url": "https://youtu.be/szYIFuu6Oxo"
+        }
+      ],
+      "notes": [
+        "Added Dec 4 2026 from books.json sync."
+      ]
+    },
+    {
+      "id": "nc-12-half-a-wall",
+      "title": "Half a Wall",
+      "subtitle": "The Number Country, Book Twelve",
+      "series": "The Number Country",
+      "series_number": 12,
+      "status": "coming",
+      "formats": [],
+      "date": "TODO",
+      "blurb": "TODO",
+      "blurb_status": "TODO",
+      "cover": "/img/books/nc-12-half-a-wall.jpg",
+      "readalong_urls": [],
+      "notes": [
+        "Added Dec 4 2026 from books.json sync."
       ]
     }
   ]
