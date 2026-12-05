@@ -13,6 +13,13 @@
       "TODO.md",
       "Makefile",
       "scripts/**"
+    ],
+    "redirects": [
+      {
+        "source": "/stats",
+        "destination": "https://resumeunicorn.com/stats",
+        "type": 302
+      }
     ]
   }
 }
